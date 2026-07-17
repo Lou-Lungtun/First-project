@@ -1,5 +1,5 @@
 <template>
-<div class="q-pa-md" style="max-width: 400px">
+  <div class="q-pa-md" style="max-width: 400px">
   <q-form @submit="onSubmit" @reset="onReset" class="q-gutter-md">
     <q-input
       filled
@@ -35,7 +35,8 @@
       />
     </div>
   </q-form>
-</div>
+  </div>
+</template>
 
 <script setup>
 import { useQuasar } from 'quasar'
